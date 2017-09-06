@@ -1,4 +1,4 @@
-One of the advantages of Necromancer is that you can play with different custom decks. With a couple of clicks you can be playing with cards created by yourself or by community.
+One of the advantages of Necromancer is that you can play with different custom decks. With a couple of clicks you can be playing with cards created by yourself or by community. Totally customizable.
 
 See below **How to create a custom deck** for creating your own.
 
