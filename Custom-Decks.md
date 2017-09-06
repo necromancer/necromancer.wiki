@@ -1,6 +1,8 @@
-# Custom Decks
+One of the advantages of Necromancer is that you can play with different custom decks. With a couple of clicks you can be playing with cards created by yourself or by community.
 
-You can play Necromancer with any custom deck compatible with the game. 
+See below **How to create a custom deck** for creating your own.
+
+See below **How to install a custom deck** for installing it once you have a custom image.
 
 ### How to create a custom deck
 To create a custom deck just create a folder with this structure:
