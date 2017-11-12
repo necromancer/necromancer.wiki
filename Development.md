@@ -1,4 +1,4 @@
-Development
+Clone and run
 ----
 You can download this master and run it by:
 
@@ -9,4 +9,15 @@ $ npm install
 $ npm start
 ```
 
-See wiki for details``
+Pacakge
+----
+```sh
+$ npm run package
+```
+
+
+Build
+----
+```sh
+$ npm run build
+```
