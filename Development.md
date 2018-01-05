@@ -1,23 +1,17 @@
 Clone and run
 ----
-You can download this master and run it by:
+You can download the project and run it by:
 
 ```sh
 $ git clone https://github.com/joancipria/Necromancer.git
 $ cd Necromancer
-$ npm install
-$ npm start
+$ git checkout develop
+$ yarn
+$ yarn run dev
 ```
-
-Pacakge
-----
-```sh
-$ npm run package
-```
-
 
 Build
 ----
 ```sh
-$ npm run build
+$ yarn run build
 ```
