@@ -1,6 +1,5 @@
 Clone
 ----
-You can download the project and run it by:
 
 ```sh
 $ git clone https://github.com/necromancer/necromancer.git
