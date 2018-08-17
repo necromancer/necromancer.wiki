@@ -10,6 +10,12 @@ Select branch
 $ cd Necromancer
 $ git checkout develop
 ```
+or
+
+```sh
+$ cd Necromancer
+$ git checkout master
+```
 
 Run
 ----
