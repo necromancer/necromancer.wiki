@@ -3,10 +3,6 @@ Clone
 
 ```sh
 $ git clone https://github.com/necromancer/necromancer.git
-$ cd necromancer
-$ git checkout develop
-$ yarn
-$ yarn run dev
 ```
 Select branch
 ----
