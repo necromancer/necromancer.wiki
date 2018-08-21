@@ -12,13 +12,13 @@ Select branch
 ----
 Then select desired branch (stable `master` or unstable `develop`). So:
 ```sh
-$ cd Necromancer
+$ cd necromancer
 $ git checkout develop
 ```
 or
 
 ```sh
-$ cd Necromancer
+$ cd necromancer
 $ git checkout master
 ```
 
