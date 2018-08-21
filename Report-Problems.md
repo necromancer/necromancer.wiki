@@ -5,6 +5,6 @@ By default Necromancer generates a log file wich you must include when opening t
 
 ## Where is this file located?
 Depending on the operating system ...
-## Linux
+### Linux
 
 `~/.config/necromancer/log.log`
