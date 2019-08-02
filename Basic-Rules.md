@@ -51,3 +51,16 @@ The columns are indicating the player deck; the numbers in each cell are indicat
 At the beginning of the duel different amounts of mana are given. The player that goes first is given 21 points of mana (the sum of mana of all Elements). At the same time, a player that goes second is given 20 points of mana. 
 
 Mana is distributed in the following way: the starting overall number of mana points in basic Elements (Fire, Water, Air and Earth) is equal 19 for the first player, and 18 for the second player. Besides, the starting number of mana points in each basic Element range randomly from 3 to 6 mana points. What concerns mana in special Element, it always equals 2 mana points for both players.
+<br><br><br>
+
+Basic battle mechanics
+The turn in Necromancer is a period of time that is given to each player alternately for making different moves and to their creatures to perform attacks and abilities. Each turn consists of 4 phases:
+
+1. Phase of gaining mana.
+2. Phase of creatures's effects.
+3. Phase of player's moves.
+4. Phase of creatures's attacks.
+
+The "left to right" rule is the rule that indicates the order of the effects, creatures's attacks and dealing damage with spells. This order is determined by the creatures's positioning, so creatures that are positioned to the left attack first. If a player has creatures on board with various effects that are automatically performed at the beginning of his turn (after the phase of gaining mana), the effects of creatures that are positioned to the left will be performed first.
+
+When dealing damage to creatures with spells that influence all opponent's creatures, the creatures that are positioned to the left will receive damage first. If a spell influences both players, at first the damage will be dealt to the opponent's creatures from the left to the right, and then the damage is dealt to caster's creatures from the left to the right.
