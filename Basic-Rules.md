@@ -1,5 +1,5 @@
 ### Deck formation
-
+#### The basics
 Each player has cards of 5 Elements (4 basic Elements and 1 special Element, related to the specific mage type). The deck is displayed by 5 vertical rows; each row is connected with a particular Element: Fire, Water, Air, Earth and the specific Element. Each Element card has its cost, i.e. the amount of mana of a particular Element you need to spend to be able to play this card. Cards of each Element are ordered corresponding to increasing values in their vertical rows: the cheapest cards are on top, the most expensive are on bottom. Herewith, there is a particular table (watch the table below), that shows the rules of deck formation.
 <br><br>
 
@@ -44,9 +44,10 @@ Each player has cards of 5 Elements (4 basic Elements and 1 special Element, rel
 
 The columns are indicating the player deck; the numbers in each cell are indicating the cost of the cards that can be located there. For example, the numbers 1-3 in the first cell of the second column mean that the top water card in player's deck can be a 1-mana water card, or a 2-mana water card, or a 3-mana water card. Higher cost cards can not be located in this cell!
 
-### Key cards in the deck
+#### Some additional rules
 Besides the listed rules of deck formation there are also some rules that apply to the content of each player’s deck.
 <br>
+* Players can’t have the same cards in their decks. So, if you have some particular card in your deck, you can be 100% sure that opponent doesn’t have this card.
 * Each deck necessarily has only one mana generator from 1 of 3 basic Elements: Fire («Priest»), Air («Elder Merfolk») and Earth («Hermit Elf»). Wherein, the starting mana resources are always distributed in a way, where you can play your mana generator on the first turn.
 * Each deck necessarily has at least 2 healing cards from the basic Elements, but not more than 4 healing cards. There are 7 healing cards from basic Elements in total. 
 * Each deck necessarily has only one mass destruction spell aimed at the enemy and his creatures or only at enemy's creatures («sweep» on the game slang) from the following list - «Fire Wave», «Chain Lightning», «Inferno».
