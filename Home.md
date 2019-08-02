@@ -1,4 +1,3 @@
-### About 
 ![Necromancer](https://raw.githubusercontent.com/necromancer/necromancer/develop/src/renderer/assets/img/title.png)
 <br>
 Necromancer is a a free, open source and multiplatform fantasy card game inspired by Spectromancer, Magic: The Gathering, Gwent and the like.
