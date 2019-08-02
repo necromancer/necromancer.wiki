@@ -53,7 +53,7 @@ At the beginning of the duel different amounts of mana are given. The player tha
 Mana is distributed in the following way: the starting overall number of mana points in basic Elements (Fire, Water, Air and Earth) is equal 19 for the first player, and 18 for the second player. Besides, the starting number of mana points in each basic Element range randomly from 3 to 6 mana points. What concerns mana in special Element, it always equals 2 mana points for both players.
 <br><br><br>
 
-Basic battle mechanics
+### Basic battle mechanics
 The turn in Necromancer is a period of time that is given to each player alternately for making different moves and to their creatures to perform attacks and abilities. Each turn consists of 4 phases:
 
 1. Phase of gaining mana.
