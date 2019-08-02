@@ -1,7 +1,7 @@
 ### Deck formation
 
 Each player has cards of 5 Elements (4 basic Elements and 1 special Element, related to the specific mage type). The deck is displayed by 5 vertical rows; each row is connected with a particular Element: Fire, Water, Air, Earth and the specific Element. Each Element card has its cost, i.e. the amount of mana of a particular Element you need to spend to be able to play this card. Cards of each Element are ordered corresponding to increasing values in their vertical rows: the cheapest cards are on top, the most expensive are on bottom. Herewith, there is a particular table (watch the table below), that shows the rules of deck formation.
-
+<br><br>
 
 <table>
   <tr>
