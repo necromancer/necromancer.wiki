@@ -40,10 +40,10 @@ Each player has cards of 5 Elements (4 basic Elements and 1 special Element, rel
     <td>7-8</td>
   </tr>
 </table>
-
+<br><br>
 
 The columns are indicating the player deck; the numbers in each cell are indicating the cost of the cards that can be located there. For example, the numbers 1-3 in the first cell of the second column mean that the top water card in player's deck can be a 1-mana water card, or a 2-mana water card, or a 3-mana water card. Higher cost cards can not be located in this cell!
-
+<br><br><br>
 
 
 
