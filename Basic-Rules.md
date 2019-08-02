@@ -3,11 +3,13 @@
 [Mana distribution](#manadistribution)  
 [Basic battle mechanics](#battlemechanics)  
 
+***
 
+
+<a name="deckformation"/>
 
 ### Deck formation
 #### The basics
-<a name="deckformation"/>
 Each player has cards of 5 Elements (4 basic Elements and 1 special Element, related to the specific mage type). The deck is displayed by 5 vertical rows; each row is connected with a particular Element: Fire, Water, Air, Earth and the specific Element. Each Element card has its cost, i.e. the amount of mana of a particular Element you need to spend to be able to play this card. Cards of each Element are ordered corresponding to increasing values in their vertical rows: the cheapest cards are on top, the most expensive are on bottom. Herewith, there is a particular table (watch the table below), that shows the rules of deck formation.
 <br><br>
 
@@ -70,17 +72,17 @@ Thus, each player necessarily has at least one mana generator from the basic Ele
 <br><br><br>
 
 
+<a name="manadistribution"/>
 
 ### Mana distribution
-<a name="manadistribution"/>
 At the beginning of the duel different amounts of mana are given. The player that goes first is given 21 points of mana (the sum of mana of all Elements). At the same time, a player that goes second is given 20 points of mana. 
 
 Mana is distributed in the following way: the starting overall number of mana points in basic Elements (Fire, Water, Air and Earth) is equal 19 for the first player, and 18 for the second player. Besides, the starting number of mana points in each basic Element range randomly from 3 to 6 mana points. What concerns mana in special Element, it always equals 2 mana points for both players.
 <br><br><br>
 
+<a name="battlemechanics"/>
 
 ### Basic battle mechanics
-<a name="battlemechanics"/>
 The turn in Necromancer is a period of time that is given to each player alternately for making different moves and to their creatures to perform attacks and abilities. Each turn consists of 4 phases:
 
 1. Phase of gaining mana.
