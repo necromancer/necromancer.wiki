@@ -52,7 +52,7 @@ Besides the listed rules of deck formation there are also some rules that apply 
 * Each deck necessarily has at least 2 healing cards from the basic Elements, but not more than 4 healing cards. There are 7 healing cards from basic Elements in total. 
 * Each deck necessarily has only one mass destruction spell aimed at the enemy and his creatures or only at enemy's creatures («sweep» on the game slang) from the following list - «Fire Wave», «Chain Lightning», «Inferno».
 * Each deck necessarily has at least one, but not more than two direct damage spells - «Armageddon», «Lightning Bolt», «Chain Lightning», «Nature’s Fury».  
-* The «1% rule». It says that if you have a card, there is less than 1% chance you also have the adjacent card, one mana higher/lower.
+* The «1% rule». It says that if you have a card, there is less than 1% chance you also have the adjacent card, one mana higher/lower. But there is an exception: the rule doesn’t apply to Fire cards with cost from 1 to 8 and 9-10.
 <br>
 Thus, each player necessarily has at least one mana generator from the basic Elements in his deck; from 2 to 4 healing cards from the basic Elements; one mass destruction spell aimed only at the enemy and/or his creatures; from 1 to 2 direct damage spells. All other cards are distributed randomly in the deck, according to the rules mentioned previously.
 
