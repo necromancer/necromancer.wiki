@@ -2,6 +2,7 @@
 
 Each player has cards of 5 Elements (4 basic Elements and 1 special Element, related to the specific mage type). The deck is displayed by 5 vertical rows; each row is connected with a particular Element: Fire, Water, Air, Earth and the specific Element. Each Element card has its cost, i.e. the amount of mana of a particular Element you need to spend to be able to play this card. Cards of each Element are ordered corresponding to increasing values in their vertical rows: the cheapest cards are on top, the most expensive are on bottom. Herewith, there is a particular table (watch the table below), that shows the rules of deck formation.
 
+
 <table>
   <tr>
     <th>Fire</th>
@@ -40,7 +41,9 @@ Each player has cards of 5 Elements (4 basic Elements and 1 special Element, rel
   </tr>
 </table>
 
+
 The columns are indicating the player deck; the numbers in each cell are indicating the cost of the cards that can be located there. For example, the numbers 1-3 in the first cell of the second column mean that the top water card in player's deck can be a 1-mana water card, or a 2-mana water card, or a 3-mana water card. Higher cost cards can not be located in this cell!
+
 
 
 
